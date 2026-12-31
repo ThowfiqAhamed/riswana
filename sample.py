@@ -1,3 +1,1 @@
-print("riswana")
-print("ramya")
-print("blessy")
+print("thowfiq")
